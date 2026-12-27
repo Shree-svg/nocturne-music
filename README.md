@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="Nocturne Music app icon">
+<img src="https://raw.githubusercontent.com/Shree-svg/nocturne-music/main/GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="Nocturne Music app icon">
 
 # Nocturne Music
 
@@ -20,6 +20,14 @@
 Nocturne brings your own audio files, imported playlists, podcasts and YouTube-linked songs into one player. It has a calm look: near-black ink in dark mode, warm paper-white in light mode, an amber accent by default and colour drawn from album artwork.
 
 It has no app ads, paywall or Nocturne account. It starts with an empty library, and you build it from your own music. You install it yourself from Xcode.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shree-svg/nocturne-music/main/docs/screenshots/home.png" width="240" alt="Home — light">
+  <img src="https://raw.githubusercontent.com/Shree-svg/nocturne-music/main/docs/screenshots/player.png" width="240" alt="Player — dark">
+  <img src="https://raw.githubusercontent.com/Shree-svg/nocturne-music/main/docs/screenshots/library.png" width="240" alt="Library — light">
+</p>
+
+<p align="center"><em>Design previews of the current build (Home, Player, Library).</em></p>
 
 ## Features
 

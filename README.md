@@ -1,4 +1,8 @@
-# Nocturne Music for iPhone — Setup Guide
+# Nocturne Music
+
+<img src="GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="112" alt="Nocturne Music app icon">
+
+![Build](https://github.com/Shree-svg/nocturne-music/actions/workflows/build.yml/badge.svg)
 
 Nocturne Music is a personal music player for iPhone, built for
 listening at night: near-black ink in dark mode, warm paper-white in
@@ -32,9 +36,10 @@ Step 4 gets your music in. Steps 5–7 are optional extras.
 
 ---
 
-## Step 1 — Unzip and open the project
+## Step 1 — Get the code and open the project
 
-1. Unzip `NocturneMusic-Shareable-iOS.zip`.
+1. Clone this repository (or use **Code → Download ZIP** on GitHub
+   and unzip it).
 2. Open the folder and double-click **`GridMusic.xcodeproj`**.
    (The project keeps its original internal name "GridMusic"; the app
    on your phone is called **Nocturne**.)

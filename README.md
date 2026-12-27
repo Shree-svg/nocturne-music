@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="Nocturne Music app icon">
-
-# Nocturne Music
-
 **A personal iPhone music player, built for listening at night.**
 
 [![Build](https://github.com/Shree-svg/nocturne-music/actions/workflows/build.yml/badge.svg)](https://github.com/Shree-svg/nocturne-music/actions/workflows/build.yml)

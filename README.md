@@ -1,7 +1,3 @@
-# Nocturne Music
-
-<img src="GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="112" alt="Nocturne Music app icon">
-
 <div align="center">
 
 <img src="GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="Nocturne Music app icon">
@@ -24,6 +20,14 @@
 Nocturne brings your own audio files, imported playlists, podcasts and YouTube-linked songs into one player. It has a calm look: near-black ink in dark mode, warm paper-white in light mode, an amber accent by default and colour drawn from album artwork.
 
 It has no app ads, paywall or Nocturne account. It starts with an empty library, and you build it from your own music. You install it yourself from Xcode.
+
+<p align="center">
+  <img src="docs/screenshots/home.png" width="240" alt="Home — light">
+  <img src="docs/screenshots/player.png" width="240" alt="Player — dark">
+  <img src="docs/screenshots/library.png" width="240" alt="Library — light">
+</p>
+
+<p align="center"><em>Design previews of the current build (Home, Player, Library), rendered by <code>tools/generate_icons.py</code>.</em></p>
 
 ## Features
 
@@ -52,7 +56,8 @@ Set your bundle ID and signing team ([Step 2](#step-2--make-it-yours-bundle-id--
 ```text
 GridMusic/         App source (Swift)
 NocturneWidgets/   Widget and Live Activity extension
-tools/             Icon generation script
+tools/             Icon and design-preview generation script
+docs/screenshots/  README design previews
 FEATURE_PARITY.md  Feature-by-feature status
 ```
 
@@ -428,7 +433,6 @@ favourites/history/settings — not the audio files themselves.
 - Endless Music / Smart Shuffle matching is **same-artist based**,
   not a recommendation engine.
 - Free Apple ID signing expires every **7 days** (press Run again).
-
 
 ### Ads, downloads and background playback
 

@@ -14,6 +14,15 @@ Dynamic Island, and full songs played inside the app through
 YouTube's official embed player. There are no app ads and no paywall;
 every feature is on.
 
+<p>
+  <img src="docs/screenshots/home.png" width="240" alt="Home — light">
+  <img src="docs/screenshots/player.png" width="240" alt="Player — dark">
+  <img src="docs/screenshots/library.png" width="240" alt="Library — light">
+</p>
+
+*Design previews of the current build (Home, Player, Library),
+rendered by `tools/generate_icons.py`.*
+
 This is a **shareable build**: it starts with an **empty library**.
 Nothing of anyone else's music, playlists or accounts is inside it.
 You import your own songs and (optionally) connect your own Spotify /

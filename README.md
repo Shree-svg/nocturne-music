@@ -2,34 +2,59 @@
 
 <img src="GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="112" alt="Nocturne Music app icon">
 
-![Build](https://github.com/Shree-svg/nocturne-music/actions/workflows/build.yml/badge.svg)
+<div align="center">
 
-Nocturne Music is a personal music player for iPhone, built for
-listening at night: near-black ink in dark mode, warm paper-white in
-light mode, one amber accent, and colour that comes from your album
-artwork. It has 5 player styles (Bold, Standard, Material, Vinyl,
-Retro click-wheel), 20 muted accent colours, synced lyrics, a 10-band
-equalizer, charts, podcasts, playlists, widgets, Live Activity /
-Dynamic Island, and full songs played inside the app through
-YouTube's official embed player. There are no app ads and no paywall;
-every feature is on.
+<img src="GridMusic/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="128" alt="Nocturne Music app icon">
 
-<p>
-  <img src="docs/screenshots/home.png" width="240" alt="Home — light">
-  <img src="docs/screenshots/player.png" width="240" alt="Player — dark">
-  <img src="docs/screenshots/library.png" width="240" alt="Library — light">
-</p>
+# Nocturne Music
 
-*Design previews of the current build (Home, Player, Library),
-rendered by `tools/generate_icons.py`.*
+**A personal iPhone music player, built for listening at night.**
 
-This is a **shareable build**: it starts with an **empty library**.
-Nothing of anyone else's music, playlists or accounts is inside it.
-You import your own songs and (optionally) connect your own Spotify /
-Apple Music / YouTube accounts. All your data stays on your phone.
+[![Build](https://github.com/Shree-svg/nocturne-music/actions/workflows/build.yml/badge.svg)](https://github.com/Shree-svg/nocturne-music/actions/workflows/build.yml)
+![iOS 17+](https://img.shields.io/badge/iOS-17%2B-black)
+![Swift 5](https://img.shields.io/badge/Swift-5-orange)
+![Xcode 26](https://img.shields.io/badge/Xcode-26-blue)
 
-Follow the steps in order. Steps 1–3 get the app on your phone.
-Step 4 gets your music in. Steps 5–7 are optional extras.
+[Features](#features) · [Quick start](#quick-start) · [Setup](#what-you-need) · [Privacy](#privacy) · [Limitations](#honest-limitations)
+
+</div>
+
+## About
+
+Nocturne brings your own audio files, imported playlists, podcasts and YouTube-linked songs into one player. It has a calm look: near-black ink in dark mode, warm paper-white in light mode, an amber accent by default and colour drawn from album artwork.
+
+It has no app ads, paywall or Nocturne account. It starts with an empty library, and you build it from your own music. You install it yourself from Xcode.
+
+## Features
+
+| | |
+|---|---|
+| **Players** | 5 styles: Bold, Standard, Material, Vinyl and Retro click-wheel |
+| **Look** | Light and dark modes, 20 accent colours, custom background picture |
+| **Listening** | Synced lyrics, sleep timer, 10-band equalizer (local files) |
+| **Sources** | Local audio files, podcasts, in-app YouTube embed |
+| **Discover** | Charts by country, Quick Picks, moods and genres, search (30-second previews) |
+| **Import** | CSV, pasted tracklists, Apollo backups, Spotify, Apple Music, TuneMyMusic files |
+| **iOS extras** | Home and Lock Screen widgets, Live Activity, Dynamic Island |
+
+## Quick start
+
+```bash
+git clone https://github.com/Shree-svg/nocturne-music.git
+cd nocturne-music
+open GridMusic.xcodeproj
+```
+
+Set your bundle ID and signing team ([Step 2](#step-2--make-it-yours-bundle-id--signing)), choose your iPhone and press **▶ Run**.
+
+## Project structure
+
+```text
+GridMusic/         App source (Swift)
+NocturneWidgets/   Widget and Live Activity extension
+tools/             Icon generation script
+FEATURE_PARITY.md  Feature-by-feature status
+```
 
 ---
 
@@ -115,6 +140,9 @@ account extends this to a year, but is not required.)
 ---
 
 ## Step 4 — Get your music in
+
+<details>
+<summary>Show details</summary>
 
 First launch is an empty library — that's expected. Pick any mix of
 these, all under the **Library** tab:
@@ -231,9 +259,12 @@ their free plan:
    the iPhone Keychain only, never in backups. No key = use the
    free CSV route; the app says so plainly.
 
----
+</details>
 
 ## Step 5 (optional) — Full songs in-app: how it works
+
+<details>
+<summary>Show details</summary>
 
 Songs with an exact YouTube link play the **full official video
 inside Nocturne** through YouTube's official embed player: queue,
@@ -252,7 +283,12 @@ Honest limits, because it's YouTube's player:
 Prefer the old behaviour? **Settings → Playback → Play full songs
 in app** off = tapping a song opens YouTube instead.
 
+</details>
+
 ## Step 6 (optional) — Widgets & Live Activity
+
+<details>
+<summary>Show details</summary>
 
 - **Home Screen widgets:** long-press Home Screen → **+** → search
   **Nocturne** → **Now Playing** (small/medium, with working
@@ -267,7 +303,12 @@ in app** off = tapping a song opens YouTube instead.
   is allowed, and that you signed the NocturneWidgets target with
   the same team + App Group (Step 2).
 
+</details>
+
 ## Step 7 (optional) — YouTube auto-sync
+
+<details>
+<summary>Show details</summary>
 
 Make songs you add to a playlist in Nocturne also appear in the
 matching YouTube Music playlist. This needs your own free Google
@@ -301,7 +342,12 @@ official API. **Deletions are never synced** — removing a song in
 Nocturne never removes it from YouTube, so nothing can be lost by
 accident. Bulk imports don't sync either; only manual adds do.
 
+</details>
+
 ## CarPlay (prepared, needs Apple's permission)
+
+<details>
+<summary>Show details</summary>
 
 The CarPlay interface code is in the app but switched off: Apple
 only allows CarPlay audio apps with the
@@ -322,9 +368,12 @@ breaks signing. If you get it granted:
 4. Build, connect to CarPlay — Nocturne appears in the app list.
    Until then, **AirPlay** from the player works today.
 
----
+</details>
 
 ## Troubleshooting
+
+<details>
+<summary>Show details</summary>
 
 - **"Untrusted Developer" / app won't open:** Settings → General →
   VPN & Device Management → trust your certificate (Step 3.5).
@@ -357,6 +406,8 @@ breaks signing. If you get it granted:
   Connected, the playlist is linked with sync on, and you used
   Personal mode with the playlist owner's account.
 
+</details>
+
 ## Privacy
 
 Your library, playlists, favourites and history live **on your
@@ -378,7 +429,6 @@ favourites/history/settings — not the audio files themselves.
   not a recommendation engine.
 - Free Apple ID signing expires every **7 days** (press Run again).
 
-Enjoy — everything's unlocked because it's your app now. 🎧
 
 ### Ads, downloads and background playback
 

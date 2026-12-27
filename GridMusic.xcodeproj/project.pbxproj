@@ -1,0 +1,498 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB1000012C00000100000001 /* GridMusicApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000012C00000100000001 /* GridMusicApp.swift */; };
+		BB1000022C00000100000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000022C00000100000001 /* ContentView.swift */; };
+		BB1000032C00000100000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000032C00000100000001 /* Models.swift */; };
+		BB1000042C00000100000001 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000042C00000100000001 /* Theme.swift */; };
+		BB1000052C00000100000001 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000052C00000100000001 /* LibraryStore.swift */; };
+		BB1000062C00000100000001 /* StoreExtras.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000062C00000100000001 /* StoreExtras.swift */; };
+		BB1000072C00000100000001 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000072C00000100000001 /* AudioPlayer.swift */; };
+		BB1000082C00000100000001 /* CatalogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000082C00000100000001 /* CatalogService.swift */; };
+		BB1000092C00000100000001 /* LyricsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000092C00000100000001 /* LyricsService.swift */; };
+		BB1000102C00000100000001 /* EmbeddedPlaylist.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000102C00000100000001 /* EmbeddedPlaylist.swift */; };
+		BB1000112C00000100000001 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000112C00000100000001 /* Components.swift */; };
+		BB1000122C00000100000001 /* HomeSearchViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000122C00000100000001 /* HomeSearchViews.swift */; };
+		BB1000132C00000100000001 /* LibraryPodcastViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000132C00000100000001 /* LibraryPodcastViews.swift */; };
+		BB1000142C00000100000001 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000142C00000100000001 /* PlayerView.swift */; };
+		BB1000152C00000100000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000152C00000100000001 /* SettingsView.swift */; };
+		BB1000162C00000100000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB2000162C00000100000001 /* Assets.xcassets */; };
+		BB1000172C00000100000001 /* VinylIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = BB2000172C00000100000001 /* VinylIcon@2x.png */; };
+		BB1000182C00000100000001 /* VinylIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = BB2000182C00000100000001 /* VinylIcon@3x.png */; };
+		BB1000192C00000100000001 /* RetroIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = BB2000192C00000100000001 /* RetroIcon@2x.png */; };
+		BB1000202C00000100000001 /* RetroIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = BB2000202C00000100000001 /* RetroIcon@3x.png */; };
+		BB1000232C00000100000001 /* Connections.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2000232C00000100000001 /* Connections.swift */; };
+		CC1000012C00000100000001 /* SharedWidgetData.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2000012C00000100000001 /* SharedWidgetData.swift */; };
+		CC1000022C00000100000001 /* YouTubeEmbed.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2000022C00000100000001 /* YouTubeEmbed.swift */; };
+		DD1000012C00000100000001 /* TuneMyMusic.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD2000012C00000100000001 /* TuneMyMusic.swift */; };
+		CC1000032C00000100000001 /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2000032C00000100000001 /* LiveActivityManager.swift */; };
+		CC1000042C00000100000001 /* CarPlayScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2000042C00000100000001 /* CarPlayScene.swift */; };
+		CC1000052C00000100000001 /* NocturneWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2000052C00000100000001 /* NocturneWidgets.swift */; };
+		CC1000062C00000100000001 /* SharedWidgetData.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2000012C00000100000001 /* SharedWidgetData.swift */; };
+		CC1000072C00000100000001 /* NocturneWidgets.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = CC2000082C00000100000001 /* NocturneWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC9000022C00000100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BB6000012C00000100000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC5000012C00000100000001;
+			remoteInfo = NocturneWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CC3000042C00000100000001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CC1000072C00000100000001 /* NocturneWidgets.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BB2000012C00000100000001 /* GridMusicApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridMusicApp.swift; sourceTree = "<group>"; };
+		BB2000022C00000100000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB2000032C00000100000001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BB2000042C00000100000001 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		BB2000052C00000100000001 /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		BB2000062C00000100000001 /* StoreExtras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreExtras.swift; sourceTree = "<group>"; };
+		BB2000072C00000100000001 /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		BB2000082C00000100000001 /* CatalogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogService.swift; sourceTree = "<group>"; };
+		BB2000092C00000100000001 /* LyricsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsService.swift; sourceTree = "<group>"; };
+		BB2000102C00000100000001 /* EmbeddedPlaylist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmbeddedPlaylist.swift; sourceTree = "<group>"; };
+		BB2000112C00000100000001 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		BB2000122C00000100000001 /* HomeSearchViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeSearchViews.swift; sourceTree = "<group>"; };
+		BB2000132C00000100000001 /* LibraryPodcastViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryPodcastViews.swift; sourceTree = "<group>"; };
+		BB2000142C00000100000001 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		BB2000152C00000100000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BB2000162C00000100000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB2000172C00000100000001 /* VinylIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "VinylIcon@2x.png"; sourceTree = "<group>"; };
+		BB2000182C00000100000001 /* VinylIcon@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "VinylIcon@3x.png"; sourceTree = "<group>"; };
+		BB2000192C00000100000001 /* RetroIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "RetroIcon@2x.png"; sourceTree = "<group>"; };
+		BB2000202C00000100000001 /* RetroIcon@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "RetroIcon@3x.png"; sourceTree = "<group>"; };
+		BB2000212C00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB2000222C00000100000001 /* GridMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GridMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB2000232C00000100000001 /* Connections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Connections.swift; sourceTree = "<group>"; };
+		CC2000012C00000100000001 /* SharedWidgetData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedWidgetData.swift; sourceTree = "<group>"; };
+		CC2000022C00000100000001 /* YouTubeEmbed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubeEmbed.swift; sourceTree = "<group>"; };
+		DD2000012C00000100000001 /* TuneMyMusic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuneMyMusic.swift; sourceTree = "<group>"; };
+		CC2000032C00000100000001 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		CC2000042C00000100000001 /* CarPlayScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayScene.swift; sourceTree = "<group>"; };
+		CC2000092C00000100000001 /* Nocturne.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Nocturne.entitlements; sourceTree = "<group>"; };
+		CC2000102C00000100000001 /* CarPlay.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CarPlay.entitlements; sourceTree = "<group>"; };
+		CC2000052C00000100000001 /* NocturneWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NocturneWidgets.swift; sourceTree = "<group>"; };
+		CC2000062C00000100000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CC2000072C00000100000001 /* NocturneWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NocturneWidgets.entitlements; sourceTree = "<group>"; };
+		CC2000082C00000100000001 /* NocturneWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NocturneWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BB3000012C00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC3000022C00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BB4000012C00000100000001 = {
+			isa = PBXGroup;
+			children = (
+				BB4000022C00000100000001 /* GridMusic */,
+				CC4000012C00000100000001 /* NocturneWidgets */,
+				BB4000032C00000100000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BB4000022C00000100000001 /* GridMusic */ = {
+			isa = PBXGroup;
+			children = (
+				BB2000012C00000100000001 /* GridMusicApp.swift */,
+				BB2000022C00000100000001 /* ContentView.swift */,
+				BB2000032C00000100000001 /* Models.swift */,
+				BB2000042C00000100000001 /* Theme.swift */,
+				BB2000052C00000100000001 /* LibraryStore.swift */,
+				BB2000062C00000100000001 /* StoreExtras.swift */,
+				BB2000072C00000100000001 /* AudioPlayer.swift */,
+				BB2000082C00000100000001 /* CatalogService.swift */,
+				BB2000092C00000100000001 /* LyricsService.swift */,
+				BB2000102C00000100000001 /* EmbeddedPlaylist.swift */,
+				BB2000112C00000100000001 /* Components.swift */,
+				BB2000122C00000100000001 /* HomeSearchViews.swift */,
+				BB2000132C00000100000001 /* LibraryPodcastViews.swift */,
+				BB2000142C00000100000001 /* PlayerView.swift */,
+				BB2000152C00000100000001 /* SettingsView.swift */,
+				BB2000232C00000100000001 /* Connections.swift */,
+				CC2000012C00000100000001 /* SharedWidgetData.swift */,
+				CC2000022C00000100000001 /* YouTubeEmbed.swift */,
+				DD2000012C00000100000001 /* TuneMyMusic.swift */,
+				CC2000032C00000100000001 /* LiveActivityManager.swift */,
+				CC2000042C00000100000001 /* CarPlayScene.swift */,
+				CC2000092C00000100000001 /* Nocturne.entitlements */,
+				CC2000102C00000100000001 /* CarPlay.entitlements */,
+				BB2000162C00000100000001 /* Assets.xcassets */,
+				BB2000172C00000100000001 /* VinylIcon@2x.png */,
+				BB2000182C00000100000001 /* VinylIcon@3x.png */,
+				BB2000192C00000100000001 /* RetroIcon@2x.png */,
+				BB2000202C00000100000001 /* RetroIcon@3x.png */,
+				BB2000212C00000100000001 /* Info.plist */,
+			);
+			path = GridMusic;
+			sourceTree = "<group>";
+		};
+		CC4000012C00000100000001 /* NocturneWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				CC2000052C00000100000001 /* NocturneWidgets.swift */,
+				CC2000062C00000100000001 /* Info.plist */,
+				CC2000072C00000100000001 /* NocturneWidgets.entitlements */,
+			);
+			path = NocturneWidgets;
+			sourceTree = "<group>";
+		};
+		BB4000032C00000100000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB2000222C00000100000001 /* GridMusic.app */,
+				CC2000082C00000100000001 /* NocturneWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BB5000012C00000100000001 /* GridMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB7000022C00000100000001 /* Build configuration list for PBXNativeTarget "GridMusic" */;
+			buildPhases = (
+				BB3000022C00000100000001 /* Sources */,
+				BB3000012C00000100000001 /* Frameworks */,
+				BB3000032C00000100000001 /* Resources */,
+				CC3000042C00000100000001 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC9000012C00000100000001 /* PBXTargetDependency */,
+			);
+			name = GridMusic;
+			productName = GridMusic;
+			productReference = BB2000222C00000100000001 /* GridMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CC5000012C00000100000001 /* NocturneWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC7000012C00000100000001 /* Build configuration list for PBXNativeTarget "NocturneWidgets" */;
+			buildPhases = (
+				CC3000012C00000100000001 /* Sources */,
+				CC3000022C00000100000001 /* Frameworks */,
+				CC3000032C00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NocturneWidgets;
+			productName = NocturneWidgets;
+			productReference = CC2000082C00000100000001 /* NocturneWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXTargetDependency section */
+		CC9000012C00000100000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CC5000012C00000100000001 /* NocturneWidgets */;
+			targetProxy = CC9000022C00000100000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXProject section */
+		BB6000012C00000100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BB5000012C00000100000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					CC5000012C00000100000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = BB7000012C00000100000001 /* Build configuration list for PBXProject "GridMusic" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB4000012C00000100000001;
+			productRefGroup = BB4000032C00000100000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BB5000012C00000100000001 /* GridMusic */,
+				CC5000012C00000100000001 /* NocturneWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BB3000032C00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB1000162C00000100000001 /* Assets.xcassets in Resources */,
+				BB1000172C00000100000001 /* VinylIcon@2x.png in Resources */,
+				BB1000182C00000100000001 /* VinylIcon@3x.png in Resources */,
+				BB1000192C00000100000001 /* RetroIcon@2x.png in Resources */,
+				BB1000202C00000100000001 /* RetroIcon@3x.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC3000032C00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BB3000022C00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB1000012C00000100000001 /* GridMusicApp.swift in Sources */,
+				BB1000022C00000100000001 /* ContentView.swift in Sources */,
+				BB1000032C00000100000001 /* Models.swift in Sources */,
+				BB1000042C00000100000001 /* Theme.swift in Sources */,
+				BB1000052C00000100000001 /* LibraryStore.swift in Sources */,
+				BB1000062C00000100000001 /* StoreExtras.swift in Sources */,
+				BB1000072C00000100000001 /* AudioPlayer.swift in Sources */,
+				BB1000082C00000100000001 /* CatalogService.swift in Sources */,
+				BB1000092C00000100000001 /* LyricsService.swift in Sources */,
+				BB1000102C00000100000001 /* EmbeddedPlaylist.swift in Sources */,
+				BB1000112C00000100000001 /* Components.swift in Sources */,
+				BB1000122C00000100000001 /* HomeSearchViews.swift in Sources */,
+				BB1000132C00000100000001 /* LibraryPodcastViews.swift in Sources */,
+				BB1000142C00000100000001 /* PlayerView.swift in Sources */,
+				BB1000152C00000100000001 /* SettingsView.swift in Sources */,
+				BB1000232C00000100000001 /* Connections.swift in Sources */,
+				CC1000012C00000100000001 /* SharedWidgetData.swift in Sources */,
+				CC1000022C00000100000001 /* YouTubeEmbed.swift in Sources */,
+				DD1000012C00000100000001 /* TuneMyMusic.swift in Sources */,
+				CC1000032C00000100000001 /* LiveActivityManager.swift in Sources */,
+				CC1000042C00000100000001 /* CarPlayScene.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC3000012C00000100000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC1000052C00000100000001 /* NocturneWidgets.swift in Sources */,
+				CC1000062C00000100000001 /* SharedWidgetData.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BB8000012C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BB8000022C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BB8000032C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = GridMusic/Nocturne.entitlements;
+				INFOPLIST_FILE = GridMusic/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nocturne;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		BB8000042C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = GridMusic/Nocturne.entitlements;
+				INFOPLIST_FILE = GridMusic/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nocturne;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		CC8000012C00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NocturneWidgets/NocturneWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NocturneWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nocturne.NocturneWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CC8000022C00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NocturneWidgets/NocturneWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NocturneWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nocturne.NocturneWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BB7000012C00000100000001 /* Build configuration list for PBXProject "GridMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB8000012C00000100000001 /* Debug */,
+				BB8000022C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB7000022C00000100000001 /* Build configuration list for PBXNativeTarget "GridMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB8000032C00000100000001 /* Debug */,
+				BB8000042C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC7000012C00000100000001 /* Build configuration list for PBXNativeTarget "NocturneWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC8000012C00000100000001 /* Debug */,
+				CC8000022C00000100000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BB6000012C00000100000001 /* Project object */;
+}
